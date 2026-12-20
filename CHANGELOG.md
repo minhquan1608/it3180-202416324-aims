@@ -7,8 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-20
+
 ### Added
 - `Cart.sort_by_title()` and `Cart.sort_by_cost()` with unit tests.
+- `search_by_category(items, category)` helper in `aims/search.py` with unit tests.
 
 ## [1.0.0] - 2026-12-20
 
